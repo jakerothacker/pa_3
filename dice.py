@@ -18,5 +18,10 @@ class Dice:
         return
 
 die_6 = Dice(6)
-print(isinstance(die_6, Dice))  
-die_6.roll_die()
+die_10 = Dice(10)
+die_20 = Dice(20)
+
+for die in [die_6, die_10, die_20]:
+    for i in range(10):
+        die.roll_die()
+
