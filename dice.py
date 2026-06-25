@@ -1,12 +1,19 @@
 import random
 
 class Dice:
-    """A generic die
+    """Represents a generic die.
+
+    Attributes:
+        sides (int): The number of sides on the die.
+
     """
     def __init__(self, sides):
         self.sides = sides
 
     def roll_die(self):
+        """Prints a number between 1 and the number of sides on the die. 
+            Requires import random
+        """
         print(f"The die has rolled a {random.randint(1, self.sides)}")
         return
 
